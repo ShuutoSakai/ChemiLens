@@ -9,6 +9,12 @@
 3. ゲーム感覚で学習
 を可能とします。
 
+## Members
+- 梁誠
+- 藤井陽也
+- 酒井柊斗
+- 筒崎乙華
+
 ### Presentations
 - [Material](https://docs.google.com/presentation/d/1rxkJ3UuX6wdnfGBtRdy55EdhyvWvW2-YSn02pmTRJsc/edit?usp=sharing)
 
